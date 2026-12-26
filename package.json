@@ -39,12 +39,12 @@
   "scripts": {
     "build": "tsdown",
     "test": "node --test",
-    "prepublishOnly": "npm run build && npm test",
-    "relock": "rm -rf node_modules package-lock.json && NODE_ENV= npm install --include=dev --include=optional"
+    "prepublishOnly": "pnpm run build && pnpm test"
   },
   "devDependencies": {
     "tsdown": "^0.23.0"
   },
+  "packageManager": "pnpm@12.25.1",
   "engines": {
     "node": ">=18.0.0"
   },
